@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/Matplotlib-Plots-11557C?style=for-the-badge&logo=plotly&logoColor=E7E9EB"/>
 <img src="https://img.shields.io/badge/Google%20Colab-Run%20online-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=E7E9EB"/>
 
-<img src="https://img.shields.io/badge/models%20completed-1-2DC653?style=flat-square"/>
+<img src="https://img.shields.io/badge/models%20completed-2-2DC653?style=flat-square"/>
 <img src="https://img.shields.io/github/last-commit/ilyasdaoudrma/machine-learning-journey?style=flat-square&color=00B4D8"/>
 <img src="https://img.shields.io/github/repo-size/ilyasdaoudrma/machine-learning-journey?style=flat-square&color=457B9D"/>
 <img src="https://img.shields.io/github/stars/ilyasdaoudrma/machine-learning-journey?style=flat-square&color=F9AB00"/>
@@ -48,9 +48,11 @@ The goal is simple: one repo that shows, model after model, how my understanding
 | # | Project | Model | Task | Datasets | Best score | Open |
 |:-:|---|---|---|---|:-:|:-:|
 | 01 | [📈 **Linear Regression**](01-linear-regression/) | Simple + multiple linear regression | Regression | Salary · Student Performance | **R² = 0.988** | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ilyasdaoudrma/machine-learning-journey/blob/main/01-linear-regression/linear_regression.ipynb) |
+| 02 | [🎯 **KNN Classification**](02-knn-classification/) | K-Nearest Neighbors (k chosen by CV) | Binary classification | Cancer cells | **CV F1 = 0.646** · test acc 0.40 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ilyasdaoudrma/machine-learning-journey/blob/main/02-knn-classification/knn_classification.ipynb) |
 
 <div align="center">
   <img src="01-linear-regression/assets/regression_plane_3d.gif" width="46%" alt="Rotating 3D multiple regression plane"/>
+  <img src="02-knn-classification/assets/knn_decision_regions.gif" width="40%" alt="KNN decision regions as k grows"/>
 </div>
 
 ## 🧭 Roadmap
@@ -59,12 +61,14 @@ The next models will be added here as the course goes on.
 
 ```mermaid
 flowchart LR
-    A["📈 Linear Regression ✅"] --> B["🎯 Classification"]
-    B --> C["🌳 Trees and Ensembles"]
+    A["📈 Linear Regression ✅"] --> B["🎯 KNN Classification ✅"]
+    B --> B2["🎯 More classifiers"]
+    B2 --> C["🌳 Trees and Ensembles"]
     C --> D["🧩 Clustering"]
     D --> E["🧠 Neural Networks"]
     E --> F["👁️ Deep Learning (CNN, RNN)"]
     style A fill:#023E8A,stroke:#00B4D8,color:#E7E9EB
+    style B fill:#023E8A,stroke:#00B4D8,color:#E7E9EB
 ```
 
 ## 🔁 How every project is built
@@ -88,11 +92,16 @@ machine-learning-journey/
 │   ├── linear_regression.ipynb  ← full notebook with outputs
 │   ├── data/                    ← the datasets used
 │   └── assets/                  ← figures and animations
+├── 02-knn-classification/
+│   ├── README.md
+│   ├── knn_classification.ipynb
+│   ├── data/
+│   └── assets/
 ├── requirements.txt
 └── README.md                    ← you are here
 ```
 
-Every new model gets its own numbered folder with the same layout: `02-…`, `03-…`, and so on.
+Every new model gets its own numbered folder with the same layout: `03-…`, `04-…`, and so on.
 
 ## ⚡ Run it
 
